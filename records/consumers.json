@@ -1,0 +1,28 @@
+[
+  {
+    "id": "job-1",
+    "purpose": "quality",
+    "allowed": [
+      "hash-a",
+      "hash-c"
+    ]
+  },
+  {
+    "id": "job-2",
+    "purpose": "quality",
+    "allowed": [
+      "hash-a"
+    ]
+  },
+  {
+    "id": "limits",
+    "dock": "dock-5",
+    "retained_units": 3
+  },
+  {
+    "id": "old",
+    "job": "job-0",
+    "digest": "hash-z",
+    "imported_at": 26
+  }
+]

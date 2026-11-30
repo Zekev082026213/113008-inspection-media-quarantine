@@ -1,0 +1,34 @@
+[
+  {
+    "id": "stick-a",
+    "device": "lab-7",
+    "session": "dock-5",
+    "purpose": "quality",
+    "files": [
+      "file-a",
+      "file-b",
+      "file-c"
+    ]
+  },
+  {
+    "id": "file-a",
+    "name": "lot.csv",
+    "digest": "hash-a",
+    "type": "measurement",
+    "size_units": 1
+  },
+  {
+    "id": "file-b",
+    "name": "readme",
+    "digest": "hash-b",
+    "type": "diagnostic",
+    "size_units": 1
+  },
+  {
+    "id": "file-c",
+    "name": "lot.csv",
+    "digest": "hash-c",
+    "type": "measurement",
+    "size_units": 1
+  }
+]

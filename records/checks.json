@@ -1,0 +1,26 @@
+[
+  {
+    "id": "scan-a",
+    "session": "dock-5",
+    "policy": "p1",
+    "digest": "hash-a",
+    "coverage": "whole",
+    "status": "clear"
+  },
+  {
+    "id": "scan-c",
+    "session": "dock-5",
+    "policy": "p1",
+    "digest": "hash-c",
+    "coverage": "partial",
+    "status": "clear"
+  },
+  {
+    "id": "change",
+    "active": "p2",
+    "requires_recheck": [
+      "hash-c"
+    ],
+    "at": 60
+  }
+]
